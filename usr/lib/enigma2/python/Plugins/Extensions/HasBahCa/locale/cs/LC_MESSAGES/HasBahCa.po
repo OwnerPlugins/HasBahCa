@@ -21,7 +21,7 @@ msgid "Access denied or wrong PIN"
 msgstr "Přístup odepřen nebo nesprávný PIN"
 
 msgid "Back"
-msgstr "Zadní"
+msgstr "Zpět"
 
 msgid "Congrats! You already have the latest version..."
 msgstr "gratuluji! Už máte nejnovější verzi..."
@@ -30,7 +30,7 @@ msgid "Do you want to install update ( %s ) now?"
 msgstr "Chcete nyní nainstalovat aktualizaci ( %s )?"
 
 msgid "Download Failed!!!"
-msgstr "Stahování se nezdařilo!!!"
+msgstr "Stažení se nezdařilo!!!"
 
 msgid "Downloaded: %d files"
 msgstr "Staženo: %d souborů"
@@ -42,11 +42,11 @@ msgid "Error checking version: %s"
 msgstr "Chyba při kontrole verze: %s"
 
 msgid "Exit"
-msgstr "Výstup"
+msgstr "Odejít"
 
 #, fuzzy
-msgid "Failed: %d files\\\\\\\\n"
-msgstr "Selhalo: %d souborů\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
+msgid "Failed: %d files\n"
+msgstr "Selhalo: %d souborů\n"
 
 msgid "Filter this category..."
 msgstr "Filtrovat tuto kategorii..."
@@ -55,25 +55,25 @@ msgid "Force Update (Developer)"
 msgstr "Vynutit aktualizaci (vývojář)"
 
 msgid "Give me a few seconds ... loading the data"
-msgstr "Dejte mi pár sekund... načítání dat"
+msgstr "Dej mi pár vteřin ... načítávamí data"
 
 msgid "HasBahCa Favorites List have been removed"
-msgstr "Seznam oblíbených HasBahCa byl odstraněn"
+msgstr "Seznam oblíbených položek HasBahCa byl odstraněn"
 
 msgid "Loading data... Please wait"
-msgstr "Načítání dat... Čekejte prosím"
+msgstr "Načítání dat... Počkejte prosím"
 
 msgid "Options"
 msgstr "Možnosti"
 
 msgid "Please now select ..."
-msgstr "Nyní prosím vyberte..."
+msgstr "Nyní prosím vyberte ..."
 
 msgid "Remove"
 msgstr "Odstranit"
 
 msgid "Remove all HasBahCa Favorite Bouquet ?"
-msgstr "Odebrat všechny oblíbené kytice HasBahCa?"
+msgstr "Odstranit všechny HasBahCa Oblíbené kytice ?"
 
 msgid "Select"
 msgstr "Vybrat"
@@ -85,8 +85,8 @@ msgid "Shuffle Favorite %s List in Progress"
 msgstr "Probíhá náhodné přehrávání seznamu %s"
 
 #, fuzzy
-msgid "Successfully downloaded: %d files\\\\\\\\n"
-msgstr "Úspěšně staženo: %d souborů\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
+msgid "Successfully downloaded: %d files\n"
+msgstr "Úspěšně staženo: %d souborů\n"
 
 msgid "Update Aborted!"
 msgstr "Aktualizace zrušena!"
@@ -98,4 +98,7 @@ msgid "Update Plugin to new version"
 msgstr "Aktualizujte plugin na novou verzi"
 
 msgid "Wait please ..."
-msgstr "Počkejte prosím..."
+msgstr "Počkejte prosím ..."
+
+msgid "Do you want to Convert %s\nto Favorite Bouquet ?\n\nAttention!! Wait while converting !!!"
+msgstr "Chcete převést %s\nna oblíbenou kytici?\n\nPozornost!! Počkejte při převodu !!!"

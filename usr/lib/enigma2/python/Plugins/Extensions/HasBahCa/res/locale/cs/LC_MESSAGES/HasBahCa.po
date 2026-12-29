@@ -107,7 +107,7 @@ msgstr ""
 msgid ""
 "Download completed!\n"
 "\n"
-msgstr "Stažení se nezdařilo!!!"
+msgstr "Stažení se nezdařilo!!!\n"
 
 #: main.py:543
 #, python-format
