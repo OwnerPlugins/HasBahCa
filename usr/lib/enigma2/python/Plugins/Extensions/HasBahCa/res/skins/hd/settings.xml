@@ -5,7 +5,7 @@
 	<widget source="progresstext" render="Label" font="Regular;13" position="367,631" size="200,33" backgroundColor="#202020" transparent="1" halign="center" zPosition="6"/>
 	<widget name="live" position="152,495" size="637,33" font="Regular;20" halign="left" foregroundColor="yellow" backgroundColor="#20000000" transparent="1" zPosition="5"/>
 	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/HasBahCa/res/pics/main2hd.png" position="0,0" size="1280,720" />
-	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/HasBahCa/res/pics/tvs.png" position="163,530" size="600,80" alphatest="blend" zPosition="5"/>
+	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/HasBahCa/res/pics/tvs.png" position="163,530" size="600,80" alphatest="off" zPosition="5"/>
 	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/HasBahCa/res/pics/sep.png" position="146,73" size="646,5" zPosition="5"/>
 	<ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/HasBahCa/res/pics/sep.png" position="146,613" size="646,5" zPosition="5"/>
 	<!-- Menu List -->

@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='2.3'
-changelog='\nAdd Update Playlist Online'
+version='2.4'
+changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
 
 TMPPATH=/tmp/HasBahCa-install
 FILEPATH=/tmp/HasBahCa-main.tar.gz
