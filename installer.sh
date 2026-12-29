@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='2.4'
-changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
+version='2.5'
+changelog='- Translations repaired: no more crashes in some languages\n- Plugin much smaller: damaged language files removed'
 
 TMPPATH=/tmp/HasBahCa-install
 FILEPATH=/tmp/HasBahCa-main.tar.gz

@@ -21,7 +21,7 @@ msgid "Access denied or wrong PIN"
 msgstr "Toegang geweigerd of verkeerde pincode"
 
 msgid "Back"
-msgstr "Rug"
+msgstr "Terug"
 
 msgid "Congrats! You already have the latest version..."
 msgstr "Gefeliciteerd! Je beschikt al over de nieuwste versie..."
@@ -42,11 +42,11 @@ msgid "Error checking version: %s"
 msgstr "Fout bij het controleren van versie: %s"
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 #, fuzzy
-msgid "Failed: %d files\\\\\\\\n"
-msgstr "Mislukt: %d bestanden\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
+msgid "Failed: %d files\n"
+msgstr "Mislukt: %d bestanden\n"
 
 msgid "Filter this category..."
 msgstr "Filter deze categorie..."
@@ -85,8 +85,8 @@ msgid "Shuffle Favorite %s List in Progress"
 msgstr "Favoriete %s lijst in willekeurige volgorde afspelen"
 
 #, fuzzy
-msgid "Successfully downloaded: %d files\\\\\\\\n"
-msgstr "Succesvol gedownload: %d bestanden\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
+msgid "Successfully downloaded: %d files\n"
+msgstr "Succesvol gedownload: %d bestanden\n"
 
 msgid "Update Aborted!"
 msgstr "Update afgebroken!"

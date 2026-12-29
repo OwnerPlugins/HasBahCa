@@ -1,18 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: HasBahCa\n"
-"POT-Creation-Date: 2025-12-12 13:07+0100\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"Language: it\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=iso-8859-1\n"
-"Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.8\n"
-"X-Poedit-Basepath: ../../../..\n"
-"X-Poedit-SearchPath-0: plugin.py\n"
-"X-Poedit-SearchPath-1: main.py\n"
+msgstr "Project-Id-Version: HasBahCa\nPOT-Creation-Date: 2025-12-12 13:07+0100\nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: it\nX-Generator: Poedit 3.8\nX-Poedit-Basepath: ../../../..\nX-Poedit-SearchPath-0: plugin.py\nX-Poedit-SearchPath-1: main.py\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 #: main.py:313
 msgid "Give me a few seconds ... loading the data"
@@ -20,7 +7,7 @@ msgstr "Dammi qualche secondo... caricamento dei dati"
 
 #: main.py:314
 msgid "Exit"
-msgstr "Uscire"
+msgstr "Esci"
 
 #: main.py:315 main.py:876 main.py:978
 msgid "Select"
@@ -79,7 +66,7 @@ msgid ""
 "\n"
 "Do you want to install it now?"
 msgstr ""
-"» disponibile la nuova versione %s.\n"
+"√à disponibile la nuova versione %s.\n"
 "\n"
 "Changelog: %s\n"
 "\n"
@@ -87,7 +74,7 @@ msgstr ""
 
 #: main.py:422
 msgid "Congrats! You already have the latest version..."
-msgstr "Congratulazioni! Hai gi‡ l'ultima versione..."
+msgstr "Congratulazioni! Hai gi√† l'ultima versione..."
 
 #: main.py:435
 #, python-format
@@ -106,7 +93,7 @@ msgid ""
 msgstr ""
 "Vuoi scaricare TUTTE le playlist M3U da GitHub?\n"
 "\n"
-"Questo scaricher‡ tutti i file .m3u dal repository HasBahCa."
+"Questo scaricher√† tutti i file .m3u dal repository HasBahCa."
 
 #: main.py:467
 msgid "Downloading ALL playlists..."
@@ -186,7 +173,7 @@ msgstr "Rimuovere tutto il bouquet preferito di HasBahCa?"
 
 #: main.py:853 main.py:1223
 msgid "HasBahCa Favorites List have been removed"
-msgstr "L'elenco dei preferiti di HasBahCa Ë stato rimosso"
+msgstr "L'elenco dei preferiti di HasBahCa √® stato rimosso"
 
 #: main.py:874 main.py:976
 msgid "Loading data... Please wait"

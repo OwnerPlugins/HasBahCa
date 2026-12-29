@@ -26,26 +26,26 @@ msgid "Congrats! You already have the latest version..."
 msgstr "Gutlaýarys! Sizde iň soňky wersiýa bar ..."
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Indi täzelenme (% s) gurmak isleýärsiňizmi?"
+msgstr "Indi täzelenme (%s) gurmak isleýärsiňizmi?"
 
 msgid "Download Failed!!!"
 msgstr "Downloadüklemek şowsuz !!!"
 
 msgid "Downloaded: %d files"
-msgstr "Göçürildi:% d faýllar"
+msgstr "Göçürildi:%d faýllar"
 
 msgid "Downloading ALL playlists..."
 msgstr "ALhli pleýist sanawlaryny göçürip almak ..."
 
 msgid "Error checking version: %s"
-msgstr "Wersiýany barlamakda säwlik:% s"
+msgstr "Wersiýany barlamakda säwlik:%s"
 
 msgid "Exit"
 msgstr "Çyk"
 
 #, fuzzy
-msgid "Failed: %d files\\\\\\\\n"
-msgstr "Şowsuz:% d faýllar \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ n"
+msgid "Failed: %d files\n"
+msgstr "Şowsuz:% d faýllar \\ n\n"
 
 msgid "Filter this category..."
 msgstr "Bu kategoriýany süzüň ..."
@@ -81,11 +81,11 @@ msgid "Select update type:"
 msgstr "Täzelenme görnüşini saýlaň:"
 
 msgid "Shuffle Favorite %s List in Progress"
-msgstr "Iň halanýan% s sanawyny üýtgediň"
+msgstr "Iň halanýan%s sanawyny üýtgediň"
 
 #, fuzzy
-msgid "Successfully downloaded: %d files\\\\\\\\n"
-msgstr "Üstünlik bilen göçürildi:% d faýllar \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ n"
+msgid "Successfully downloaded: %d files\n"
+msgstr "Üstünlik bilen göçürildi:% d faýllar \\ n\n"
 
 msgid "Update Aborted!"
 msgstr "Täzelenme ýatyryldy!"
